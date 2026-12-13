@@ -57,5 +57,8 @@
     "yt-search": "^2.10.4",
     "ytdl-core": "^4.11.2",
     "youtube-search-api": "^2.0.1"
+  },
+  "overrides": {
+    "axios-cookiejar-support": "6.0.4"
   }
 }
